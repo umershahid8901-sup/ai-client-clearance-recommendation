@@ -1,0 +1,6 @@
+BusinessType,Input,Budget,Scope,SuggestedPlatform,Features,TechStack
+Logistics,I run a logistics business and need help with digital solutions.,High,Small,Web App,"Tracking system, Route optimization",MERN Stack
+E-commerce,I run a e-commerce business and need help with digital solutions.,Medium,Large,Mobile App,"Product catalog, Cart system",Kotlin/Swift + MySQL
+Restaurant,I run a restaurant business and need help with digital solutions.,Low,Medium,Web App,"Online ordering, Table booking",Laravel + Vue.js
+Finance,I run a finance business and need help with digital solutions.,Medium,Medium,Desktop App,"Reports, Expense tracking",C# .NET + SQL Server
+Salon,I run a salon business and need help with digital solutions.,Low,Medium,Desktop App,"Appointment booking, Promotions",JavaFX + MySQL
